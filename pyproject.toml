@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemma-realtime-vlm"
+version = "0.1.0"
+description = "Realtime Gemma VLM video inference demo with Ollama and OpenCV."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.9.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+gemma-vlm-demo = "gemma_realtime_vlm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

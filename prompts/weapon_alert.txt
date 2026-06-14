@@ -1,0 +1,5 @@
+Inspect this video frame and respond only with JSON.
+Detect whether there is any gun object in the frame.
+Use this exact schema: {"is_alert": true/false, "detected": "short summary", "conf": 0.0}.
+If no gun is present, set is_alert to false, detected to an empty string, and conf to 0.0.
+If a gun is present, set is_alert to true and summarize it briefly.
